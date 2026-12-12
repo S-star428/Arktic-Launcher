@@ -48,10 +48,6 @@ Release downloads and further documentation will be added when available.
 
 Minecraft game files, Java, and third-party mods are not included in this repository.
 
-## Contact
-
-Maintainer contact: REPLACE_WITH_YOUR_CONTACT
-
 ## Disclaimer
 
 Arktic Launcher is an independent community project.
